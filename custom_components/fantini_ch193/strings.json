@@ -1,0 +1,1 @@
+{"config":{"step":{"user":{"title":"Intelliclima+","data":{"username":"Username","password":"Password"}}},"error":{"cannot_connect":"Unable to connect or authenticate","no_devices":"No CH193 Wi-Fi found"},"abort":{"already_configured":"Already configured"}}}

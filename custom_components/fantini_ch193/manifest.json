@@ -1,0 +1,15 @@
+{
+  "domain": "fantini_ch193",
+  "name": "Fantini Cosmi CH193",
+  "version": "1.0.0",
+  "config_flow": true,
+  "requirements": [
+    "pyintelliclima==0.5.0"
+  ],
+  "iot_class": "cloud_polling",
+  "codeowners": [
+    "@Valelaco"
+  ],
+  "documentation": "https://github.com/Valelaco/ha-fantini-cosmi-ch193",
+  "issue_tracker": "https://github.com/Valelaco/ha-fantini-cosmi-ch193/issues"
+}
